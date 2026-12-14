@@ -34,11 +34,14 @@ def main():
     marked = img.copy()
     cv2.rectangle(marked, (80, 80), (260, 240), (255, 0, 0), 3)
 
+    # 5.进行边缘检测
+    edges = cv2.Canny(gray,50,150)
+
     # 5. 把结果保存到 output 目录
     cv2.imwrite(os.path.join(OUT_DIR, "gray.jpg"), gray)
     cv2.imwrite(os.path.join(OUT_DIR, "blurred.jpg"), blurred)
     cv2.imwrite(os.path.join(OUT_DIR, "marked.jpg"), marked)
-
+    cv2.imwrite(os.path.join(OUT_DIR, "edges.jpg"), edges)
     print("处理完成，结果保存在 output/ 目录")
 
     # 6. 弹窗显示标注图，按任意键关闭窗口
