@@ -1,0 +1,15 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 生成的图片产物（保留目录占位）
+output/*.jpg
+output/*.png
+!output/.gitkeep
